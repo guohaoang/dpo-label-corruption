@@ -1,0 +1,16 @@
+# Exact versions used for the reported runs (Modal H100 image, Python 3.12).
+# On a local GPU, install the CUDA build of torch that matches your driver first.
+torch==2.15.0
+transformers==5.25.1
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+pandas==3.1.2
+pyarrow==26.0.1
+numpy==2.5.5
+scipy==1.18.1
+pyyaml==6.0.4
+matplotlib==3.11.2
+tqdm==4.70.1
+pytest
+modal==1.7.0

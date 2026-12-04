@@ -21,3 +21,12 @@ wandb/
 
 # OS
 .DS_Store
+
+# Generated data and results
+data/
+runs/
+results/
+quickstart/
+pilot/
+logs/
+*.egg-info/

@@ -1,0 +1,29 @@
+# Small end-to-end check that runs in minutes on a laptop (CPU or Apple MPS).
+# Values here override configs/base.yaml.
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+
+data:
+  n_train: 200
+  n_test: 100
+  n_gen: 20
+  max_prompt_tokens: 256
+  max_response_tokens: 256
+  max_eval_response_tokens: 256
+
+train:
+  micro_batch: 2
+  grad_accum: 4
+  grad_checkpointing: false
+
+eval:
+  batch_size: 4
+
+gen:
+  max_new_tokens: 64
+  batch_size: 10
+
+paths:
+  data: quickstart/data/processed
+  cache: quickstart/data/cache
+  runs: quickstart/runs
+  results: quickstart/results

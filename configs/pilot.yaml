@@ -1,0 +1,9 @@
+# Learning-rate pilot: clean labels, beta = 0.1, 2,000 training pairs.
+# Run once per candidate learning rate with --set train.lr=<value> and separate runs/results paths.
+data:
+  n_train: 2000
+paths:
+  data: pilot/data/processed
+  cache: pilot/data/cache
+  runs: pilot/runs
+  results: pilot/results

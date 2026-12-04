@@ -1,0 +1,9 @@
+# Settings for H100 runs on Modal, merged on top of base.yaml for every Modal run.
+# Still 32 pairs per optimiser step (8 x 4); larger batches only use the H100's memory.
+train:
+  micro_batch: 8
+  grad_accum: 4
+eval:
+  batch_size: 32
+gen:
+  batch_size: 64
